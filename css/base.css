@@ -1,0 +1,209 @@
+/* ==========================================================================
+   Multiforme — Base Styles, Typography & GPU Levitation Animations
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  transition: background-color 0.3s var(--ease-silk), color 0.3s var(--ease-silk);
+}
+
+main {
+  flex: 1;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+  margin: 0;
+  font-weight: 500;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* ==========================================================================
+   GPU-Accelerated Organic Levitation & Dynamic Breathing Floor Shadows
+   ========================================================================== */
+
+@keyframes levitate-organic {
+  0%,
+  100% {
+    transform: translate3d(0, 11px, 0) rotate(-0.65deg);
+  }
+  50% {
+    transform: translate3d(0, -12px, 0) rotate(0.75deg);
+  }
+}
+
+@keyframes levitate-subtle {
+  0%,
+  100% {
+    transform: translate3d(0, 6px, 0) rotate(-0.35deg);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0) rotate(0.4deg);
+  }
+}
+
+@keyframes shadow-breathe {
+  0%,
+  100% {
+    transform: scale3d(1.06, 1, 1);
+    opacity: 0.44;
+  }
+  50% {
+    transform: scale3d(0.82, 0.88, 1);
+    opacity: 0.18;
+  }
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.page-enter {
+  animation: page-enter 0.35s var(--ease-silk) both;
+}
+
+.animate-levitate {
+  animation: levitate-organic 6.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-levitate-subtle {
+  animation: levitate-subtle 6.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-shadow-breathe {
+  animation: shadow-breathe 6.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-shadow-breathe-subtle {
+  animation: shadow-breathe 6.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+/* Scroll Reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition: opacity 0.48s var(--ease-silk), transform 0.48s var(--ease-silk);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-levitate,
+  .animate-levitate-subtle,
+  .animate-shadow-breathe,
+  .animate-shadow-breathe-subtle {
+    animation: none !important;
+  }
+
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+  }
+}

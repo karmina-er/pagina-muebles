@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Multiforme — Mueblería de Autor</title>
+    <meta
+      name="description"
+      content="Multiforme: mobiliario arquitectónico contemporáneo de alta gama en nogal europeo, travertino apomazado y bronce cepillado."
+    />
+    <meta property="og:title" content="Multiforme — Mueblería de Autor" />
+    <meta
+      property="og:description"
+      content="Mobiliario residencial escultórico de alto valor. Catálogo curado, cita en showroom y galería de materiales nobles."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Configuración PWA -->
+    <meta name="theme-color" content="#C5A587" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Multiforme" />
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script>
+      try {
+        if (localStorage.getItem('multiforme_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="mf-header"></div>
+
+    <main class="page-enter">
+      <!-- Hero Section with Floating Centerpiece & Dynamic Floor Shadow -->
+      <section class="container hero-section">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow">Colección Residencial 2026 · Series Numeradas</div>
+            <h1 class="hero-title">Escultura habitable en nogal, piedra y bronce.</h1>
+            <p class="hero-lead">
+              Mobiliario de autor concebido como piezas de galería. Proporciones serenas, materiales
+              vivos y acabados pensados para acompañar generaciones.
+            </p>
+            <div class="hero-cta-row">
+              <a href="catalogo.html" class="btn-sweep btn-sweep--outline btn-sweep--lg">
+                <span>Explorar colección</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a href="contacto.html" class="hero-text-link">Cita privada en showroom</a>
+            </div>
+          </div>
+
+          <div id="hero-showcase-host"></div>
+        </div>
+
+        <!-- 4-Column Craftsmanship Strip -->
+        <div class="metrics-strip">
+          <div class="metric-cell reveal-item">
+            <div class="metric-value tabular-nums">25 años</div>
+            <div class="metric-label">Maestría en ebanistería residencial</div>
+          </div>
+          <div class="metric-cell reveal-item">
+            <div class="metric-value tabular-nums">100% FSC</div>
+            <div class="metric-label">Nogal europeo y roble certificado</div>
+          </div>
+          <div class="metric-cell reveal-item">
+            <div class="metric-value tabular-nums">10 años</div>
+            <div class="metric-label">Garantía en estructura y bronce</div>
+          </div>
+          <div class="metric-cell reveal-item">
+            <div class="metric-value">Guante blanco</div>
+            <div class="metric-label">Entrega e instalación asegurada</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Floating Gallery Cards -->
+      <section class="container page-section">
+        <div class="section-head-row reveal-item">
+          <div>
+            <div class="eyebrow">Selección Curatorial</div>
+            <h2 class="section-title">Piezas destacadas en suspensión</h2>
+          </div>
+          <a href="catalogo.html" class="section-link">
+            <span id="explore-all-count">Explorar toda la colección</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div id="featured-grid" class="cards-grid"></div>
+      </section>
+
+      <!-- High-Contrast Deep Charcoal Atelier Section -->
+      <section class="container" style="padding-top: 2rem; padding-bottom: 2rem;">
+        <div class="atelier-box reveal-item">
+          <div class="atelier-grid">
+            <div>
+              <div class="eyebrow" style="color: #C5A587;">Atelier Multiforme</div>
+              <h2 class="atelier-title">Materiales nobles con pátina viva</h2>
+              <p class="atelier-copy">
+                Rechazamos los recubrimientos sintéticos. Trabajamos exclusivamente con piedras de
+                cantera abierta, textiles teñidos en tina y bronce sólido sin lacas plásticas.
+              </p>
+              <div style="margin-top: 1.5rem;">
+                <a href="contacto.html" class="btn-sweep btn-sweep--bronze-outline btn-sweep--md">
+                  <span>Solicitar muestrario de materiales</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="atelier-pillars">
+              <div class="atelier-pillar">
+                <h3>01. Terciopelo y lino natural</h3>
+                <p>
+                  Tejidos de pelo corto en algodón italiano de 620 g/m² y bouclé francés sin
+                  tratamientos sintéticos.
+                </p>
+              </div>
+              <div class="atelier-pillar">
+                <h3>02. Bronce cepillado</h3>
+                <p>
+                  Perfiles macizos acabados manualmente con cepillo de acero fino y cera
+                  microcristalina de pátina cálida.
+                </p>
+              </div>
+              <div class="atelier-pillar">
+                <h3>03. Travertino y nogal</h3>
+                <p>
+                  Piedra natural apomazada de cantera abierta combinada con maderas nobles secadas
+                  durante veinticuatro meses.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="mf-footer"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/inicio.js"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('sw.js').catch((err) => {
+            console.error('Error al registrar el Service Worker:', err);
+          });
+        });
+      }
+    </script>
+  </body>
+</html>

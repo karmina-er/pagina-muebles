@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto · Multiforme</title>
+    <meta name="description" content="Solicita una cita privada en showroom o asesoría de interiorismo residencial en Multiforme." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/pages.css" />
+    <script>
+      try {
+        if (localStorage.getItem('multiforme_theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="mf-header"></div>
+
+    <main class="container page-section page-enter">
+      <div class="page-header">
+        <div>
+          <div class="eyebrow">Atención Privada y Arquitectos</div>
+          <h1 class="page-title">Contacto y citas en showroom</h1>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="surface-card">
+          <div id="contacto-success" style="display: none;"></div>
+
+          <form id="contacto-form" novalidate style="display: flex; flex-direction: column; gap: 1.25rem;">
+            <div class="form-grid-2">
+              <div>
+                <label for="contacto-nombre" class="field-label">Nombre completo *</label>
+                <input
+                  id="contacto-nombre"
+                  type="text"
+                  class="input-control"
+                  placeholder="Ej. Valeria Mendoza"
+                />
+                <div id="err-nombre" role="alert" class="field-error" style="display: none;"></div>
+              </div>
+
+              <div>
+                <label for="contacto-email" class="field-label">Correo electrónico *</label>
+                <input
+                  id="contacto-email"
+                  type="email"
+                  class="input-control"
+                  placeholder="nombre@estudio.com"
+                />
+                <div id="err-email" role="alert" class="field-error" style="display: none;"></div>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div>
+                <label for="contacto-telefono" class="field-label">Teléfono de contacto *</label>
+                <input
+                  id="contacto-telefono"
+                  type="tel"
+                  class="input-control"
+                  placeholder="+34 600 123 456"
+                />
+                <div id="err-telefono" role="alert" class="field-error" style="display: none;"></div>
+              </div>
+
+              <div>
+                <label for="contacto-motivo" class="field-label">Motivo de consulta</label>
+                <select id="contacto-motivo" class="select-control">
+                  <option value="Cita privada en showroom">Cita privada en showroom</option>
+                  <option value="Asesoría de interiorismo residencial">Asesoría de interiorismo residencial</option>
+                  <option value="Fabricación en medida especial">Fabricación en medida especial</option>
+                  <option value="Muestrario de terciopelos y piedras">Muestrario de terciopelos y piedras</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="contacto-showroom" class="field-label">Showroom de preferencia</label>
+              <select id="contacto-showroom" class="select-control">
+                <option value="Madrid — Ortega y Gasset">Madrid — Ortega y Gasset 48</option>
+                <option value="Milán — Via Brera">Milán — Via Brera 24</option>
+                <option value="Ciudad de México — Polanco">Ciudad de México — Masaryk 310</option>
+              </select>
+            </div>
+
+            <div>
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem;">
+                <label for="contacto-mensaje" class="field-label" style="margin: 0;">Detalles de tu espacio o piezas de interés *</label>
+                <span id="contacto-msg-count" class="font-mono tabular-nums" style="font-size: 0.75rem; color: var(--text-muted);">0/20 mín.</span>
+              </div>
+              <textarea
+                id="contacto-mensaje"
+                rows="4"
+                class="textarea-control"
+                placeholder="Indícanos medidas aproximadas, acabados deseados o fecha preferida para tu visita..."
+              ></textarea>
+              <div id="err-mensaje" role="alert" class="field-error" style="display: none;"></div>
+            </div>
+
+            <div>
+              <label class="checkbox-label" style="align-items: flex-start; font-size: 0.75rem; color: var(--text-secondary);">
+                <input id="contacto-privacidad" type="checkbox" style="margin-top: 2px;" />
+                <span>Acepto el tratamiento confidencial de mis datos para coordinar la asesoría solicitada por Multiforme.</span>
+              </label>
+              <div id="err-privacidad" role="alert" class="field-error" style="display: none;"></div>
+            </div>
+
+            <div>
+              <button type="submit" class="btn-sweep btn-sweep--dark btn-sweep--md">
+                <span>Solicitar atención privada</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="summary-card" style="padding: 2rem;">
+          <h2 class="font-display" style="font-size: 1.65rem;">Galerías Multiforme</h2>
+
+          <div style="display: flex; flex-direction: column; gap: 1.1rem; font-size: 0.875rem; color: var(--text-secondary);">
+            <div>
+              <div style="font-weight: 600; color: var(--text-primary);">Madrid · Sede Central</div>
+              <div>Calle de José Ortega y Gasset 48, Barrio de Salamanca</div>
+            </div>
+            <div>
+              <div style="font-weight: 600; color: var(--text-primary);">Horario de galería</div>
+              <div>Lunes a Sábado · 10:30 – 20:00 h (citas privadas fuera de horario)</div>
+            </div>
+            <div>
+              <div style="font-weight: 600; color: var(--text-primary);">Línea directa de atención</div>
+              <div class="font-mono">+34 910 842 190</div>
+            </div>
+            <div>
+              <div style="font-weight: 600; color: var(--text-primary);">Estudios de arquitectura</div>
+              <div>trade@multiforme.com</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <div id="mf-footer"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/contacto.js"></script>
+  </body>
+</html>

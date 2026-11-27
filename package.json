@@ -1,0 +1,35 @@
+{
+  "name": "multiforme-static",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node -e \"const fs=require('fs'); const req=['index.html','catalogo.html','producto.html','carrito.html','contacto.html','admin.html','404.html','css/variables.css','css/base.css','css/components.css','css/pages.css','js/main.js','data/productos.json']; for(const f of req){ if(!fs.existsSync(f)) throw new Error('Missing '+f); } console.log('Static site verified');\"",
+    "lint": "node -e \"const fs=require('fs'), cp=require('child_process'); for(const f of fs.readdirSync('js')){ if(f.endsWith('.js')) cp.execFileSync('node',['--check','js/'+f]); } console.log('Vanilla JS syntax verified');\""
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^8.3.0",
+    "express": "^4.21.2",
+    "dotenv": "^17.2.3",
+    "motion": "^12.23.24"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2",
+    "@types/express": "^4.17.21"
+  }
+}
