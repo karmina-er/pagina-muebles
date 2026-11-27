@@ -1,25 +1,38 @@
 {
-  "name": "Mi Aplicación PWA",
-  "short_name": "Mi PWA",
-  "description": "Aplicación web progresiva con soporte sin conexión.",
+  "id": "/pagina-muebles/",
+  "name": "Multiforme — Mueblería de Autor",
+  "short_name": "Multiforme",
+  "description": "Catálogo exclusivo de mobiliario de diseño residencial con soporte sin conexión.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#ffffff",
-  "theme_color": "#2563eb",
+  "theme_color": "#C5A587",
   "icons": [
     {
       "src": "icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
     },
     {
       "src": "icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
